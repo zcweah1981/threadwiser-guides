@@ -1,6 +1,6 @@
 # Query your own Reddit matches with ChatGPT or Claude
 
-The [ThreadWiser MCP integration](https://threadwiser.com/?lang=en-US#mcp) gives a compatible client read-only access to data associated with the ThreadWiser account you authorize. It does not operate your Reddit account.
+The [ThreadWiser MCP integration](https://threadwiser.com/guides/reddit-mcp/en-US) gives a compatible client read-only access to data associated with the ThreadWiser account you authorize. It does not operate your Reddit account.
 
 ## Connect
 

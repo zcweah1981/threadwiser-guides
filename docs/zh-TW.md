@@ -2,7 +2,7 @@
 
 [ThreadWiser](https://threadwiser.com/?lang=zh-TW) · [安裝與設定](https://threadwiser.com/faq?lang=zh-TW#install) · [MCP](../MCP.md)
 
-## 如何用關鍵字追蹤 Reddit 社群
+## [如何用關鍵字追蹤 Reddit 社群](https://threadwiser.com/guides/reddit-monitoring/zh-TW)
 
 **從哪裡開始**
 
@@ -16,7 +16,7 @@
 
 開啟原文確認日期、限制與後續更新。若多數結果和目標無關，把籠統的詞換成具體片語。結果數量只代表目前追蹤的範圍。
 
-## 對照翻譯 Reddit 貼文與留言
+## [對照翻譯 Reddit 貼文與留言](https://threadwiser.com/guides/reddit-translation/zh-TW)
 
 **從哪裡開始**
 
@@ -30,7 +30,7 @@
 
 確認是發文者或其他人說的，保留版本號、否定詞和縮寫。若無法確定對方的意思，可以先問他用的是哪個版本。
 
-## 用 AI 準備自然的 Reddit 英文回覆
+## [用 AI 準備自然的 Reddit 英文回覆](https://threadwiser.com/guides/reddit-ai-replies/zh-TW)
 
 **從哪裡開始**
 
@@ -44,7 +44,7 @@
 
 刪除沒有親自確認的成效、數字與推薦。將草稿貼到回覆框，再讀一次上文與板規，確認後自行送出。
 
-## 透過 MCP 在 ChatGPT 與 Claude 查詢 Reddit 追蹤結果
+## [透過 MCP 在 ChatGPT 與 Claude 查詢 Reddit 追蹤結果](https://threadwiser.com/guides/reddit-mcp/zh-TW)
 
 **從哪裡開始**
 

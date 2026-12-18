@@ -2,7 +2,7 @@
 
 [ThreadWiser](https://threadwiser.com/?lang=ko-KR) · [설치 방법](https://threadwiser.com/faq?lang=ko-KR#install) · [MCP](../MCP.md)
 
-## 키워드로 Reddit 커뮤니티 모니터링하기
+## [키워드로 Reddit 커뮤니티 모니터링하기](https://threadwiser.com/guides/reddit-monitoring/ko-KR)
 
 **시작하기**
 
@@ -16,7 +16,7 @@
 
 원문에서 작성일과 제약 조건, 추가 내용을 확인하세요. 관련 없는 글이 많으면 단어를 구체적인 표현으로 바꾸세요. 결과 수는 설정한 범위에 따라 달라집니다.
 
-## Reddit 게시물과 댓글을 원문과 비교하며 번역하기
+## [Reddit 게시물과 댓글을 원문과 비교하며 번역하기](https://threadwiser.com/guides/reddit-translation/ko-KR)
 
 **시작하기**
 
@@ -30,7 +30,7 @@ That worked for me, until the update. 앞부분만 보면 성공한 방법처럼
 
 글쓴이와 다른 댓글 작성자를 구분하세요. 부정 표현, 약어, 버전 번호는 원문에서 다시 확인하고 의미가 모호하면 어떤 버전을 사용했는지 물어보세요.
 
-## 한국어 메모로 Reddit 영어 답글 초안 작성하기
+## [한국어 메모로 Reddit 영어 답글 초안 작성하기](https://threadwiser.com/guides/reddit-ai-replies/ko-KR)
 
 **시작하기**
 
@@ -44,7 +44,7 @@ That worked for me, until the update. 앞부분만 보면 성공한 방법처럼
 
 검증하지 않은 수치와 효과, 추천 문구를 지우세요. Reddit 답글 칸에 붙여넣고 상위 댓글과 커뮤니티 규칙을 다시 읽은 뒤 직접 게시하세요.
 
-## MCP로 Reddit 관심 글을 ChatGPT와 Claude에 연결하기
+## [MCP로 Reddit 관심 글을 ChatGPT와 Claude에 연결하기](https://threadwiser.com/guides/reddit-mcp/ko-KR)
 
 **시작하기**
 

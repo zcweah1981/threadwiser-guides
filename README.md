@@ -6,6 +6,13 @@ A practical starting point for people reading Reddit in a second language. Follo
 
 [ThreadWiser website](https://threadwiser.com/?lang=en-US) · [Installation and account setup](https://threadwiser.com/faq?lang=en-US#install) · [Read-only MCP examples](./MCP.md)
 
+## Step-by-step guides
+
+- [Monitor Reddit communities by keyword](https://threadwiser.com/guides/reddit-monitoring/en-US)
+- [Read translated posts and comments alongside the original](https://threadwiser.com/guides/reddit-translation/en-US)
+- [Draft an English reply from notes in your own language](https://threadwiser.com/guides/reddit-ai-replies/en-US)
+- [Connect ChatGPT or Claude to your matches with MCP](https://threadwiser.com/guides/reddit-mcp/en-US)
+
 ## A ten-minute research exercise
 
 Suppose you make a podcast editor and want to learn where transcription breaks down. Pick a community where people talk about editing audio. Read its rules before joining any discussion.

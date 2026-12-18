@@ -2,7 +2,7 @@
 
 [ThreadWiser](https://threadwiser.com/) · [安装与设置](https://threadwiser.com/faq#install) · [MCP](../MCP.md)
 
-## 如何用关键词监控 Reddit 社区
+## [如何用关键词监控 Reddit 社区](https://threadwiser.com/guides/reddit-monitoring/zh-CN)
 
 **从哪里开始**
 
@@ -16,7 +16,7 @@
 
 打开原帖，检查发布时间、作者的限制条件和后续编辑。若大部分命中都在讨论无关场景，把单个宽泛的词换成更具体的短语。命中数只代表你的关注范围。
 
-## 如何对照翻译 Reddit 帖子和评论
+## [如何对照翻译 Reddit 帖子和评论](https://threadwiser.com/guides/reddit-translation/zh-CN)
 
 **从哪里开始**
 
@@ -30,7 +30,7 @@
 
 分清发帖人和评论者。保留版本号、否定词和缩写原文。如果译文无法确定指代，就在回复中先询问对方使用的版本。
 
-## 用 AI 起草自然的 Reddit 英文回复
+## [用 AI 起草自然的 Reddit 英文回复](https://threadwiser.com/guides/reddit-ai-replies/zh-CN)
 
 **从哪里开始**
 
@@ -44,7 +44,7 @@
 
 删除没有亲自确认的效果、数字和产品推荐。把草稿放进 Reddit 回复框，再看一次上文和版规，确认后由你点击发布。
 
-## 用 MCP 把 Reddit 关注结果接入 ChatGPT 和 Claude
+## [用 MCP 把 Reddit 关注结果接入 ChatGPT 和 Claude](https://threadwiser.com/guides/reddit-mcp/zh-CN)
 
 **从哪里开始**
 

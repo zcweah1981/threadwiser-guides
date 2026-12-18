@@ -2,7 +2,7 @@
 
 [ThreadWiser](https://threadwiser.com/?lang=ja-JP) · [インストール](https://threadwiser.com/faq?lang=ja-JP#install) · [MCP](../MCP.md)
 
-## キーワードで Reddit のコミュニティを追跡する方法
+## [キーワードで Reddit のコミュニティを追跡する方法](https://threadwiser.com/guides/reddit-monitoring/ja-JP)
 
 **最初の設定**
 
@@ -16,7 +16,7 @@
 
 投稿日、制約、その後の追記を原文で確認します。無関係な話題が多ければ、広い意味の単語を具体的なフレーズに替えます。件数は選んだ範囲に限られます。
 
-## Reddit の投稿とコメントを原文と見比べて翻訳する
+## [Reddit の投稿とコメントを原文と見比べて翻訳する](https://threadwiser.com/guides/reddit-translation/ja-JP)
 
 **最初の設定**
 
@@ -30,7 +30,7 @@ That worked for me, until the update. の前半だけなら成功例に見えま
 
 投稿者と他の参加者を区別し、否定表現、略語、バージョン番号を原文で確かめます。対象が曖昧なときは試したバージョンを尋ねます。
 
-## 日本語のメモから AI で Reddit の英語返信を下書きする
+## [日本語のメモから AI で Reddit の英語返信を下書きする](https://threadwiser.com/guides/reddit-ai-replies/ja-JP)
 
 **最初の設定**
 
@@ -44,7 +44,7 @@ That worked for me, until the update. の前半だけなら成功例に見えま
 
 確認できない数値や効果、推薦を削ります。返信欄に貼り付け、元のコメントとコミュニティのルールを読み直してから自分で投稿します。
 
-## MCP で Reddit の検索結果を ChatGPT・Claude と連携
+## [MCP で Reddit の検索結果を ChatGPT・Claude と連携](https://threadwiser.com/guides/reddit-mcp/ja-JP)
 
 **最初の設定**
 

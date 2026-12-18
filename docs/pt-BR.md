@@ -2,7 +2,7 @@
 
 [ThreadWiser](https://threadwiser.com/?lang=pt-BR) · [Instalação](https://threadwiser.com/faq?lang=pt-BR#install) · [MCP](../MCP.md)
 
-## Como monitorar o Reddit por palavras-chave
+## [Como monitorar o Reddit por palavras-chave](https://threadwiser.com/guides/reddit-monitoring/pt-BR)
 
 **Por onde começar**
 
@@ -16,7 +16,7 @@ Para pesquisar transcrição de podcasts, acompanhe transcription accuracy e spe
 
 Confira a data, as limitações e as edições no post original. Troque termos amplos por frases mais específicas se houver muito ruído. A contagem reflete o recorte que você escolheu.
 
-## Como traduzir posts e comentários do Reddit em contexto
+## [Como traduzir posts e comentários do Reddit em contexto](https://threadwiser.com/guides/reddit-translation/pt-BR)
 
 **Por onde começar**
 
@@ -30,7 +30,7 @@ Em “That worked for me, until the update”, o começo parece uma recomendaç�
 
 Diferencie o autor do post dos demais participantes. Confira negações, siglas e versões no original. Se houver dúvida, pergunte qual versão a pessoa testou.
 
-## Prepare respostas em inglês para o Reddit com IA
+## [Prepare respostas em inglês para o Reddit com IA](https://threadwiser.com/guides/reddit-ai-replies/pt-BR)
 
 **Por onde começar**
 
@@ -44,7 +44,7 @@ Se você só testou um microfone em casa, pode dizer “I tried it in a quiet ro
 
 Retire resultados, números e recomendações que você não pode confirmar. Cole o rascunho no Reddit, releia a conversa e as regras da comunidade e decida se quer publicar.
 
-## Conecte sua pesquisa no Reddit ao ChatGPT ou Claude via MCP
+## [Conecte sua pesquisa no Reddit ao ChatGPT ou Claude via MCP](https://threadwiser.com/guides/reddit-mcp/pt-BR)
 
 **Por onde começar**
 
